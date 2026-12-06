@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GrowMyFood
 
 GrowMyFood is a responsive gardening companion for planning a vegetable garden, tracking care, checking live weather, recording harvests, and connecting with other growers. It runs in a local demo mode by default and can use Supabase for accounts and shared data.
@@ -67,3 +68,6 @@ Marketplace listings do not take payments. Sellers can optionally share a contac
 npm run lint
 npm run build
 ```
+=======
+# genxcodeeeeeee
+>>>>>>> 7fbc148f12f3a3b86a137b1c4bcb84687650f775
